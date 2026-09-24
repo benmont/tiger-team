@@ -1,0 +1,14 @@
+{
+  "name": "tiger-team",
+  "description": "Adversarial architecture reviewers for coding agents.",
+  "owner": {
+    "name": "benmont"
+  },
+  "plugins": [
+    {
+      "name": "tiger-team",
+      "source": "./",
+      "description": "Adversarial architecture reviewers, one skill per team member."
+    }
+  ]
+}
