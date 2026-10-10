@@ -7,7 +7,8 @@ findings ranked by cost-if-wrong. Nothing about what is good.
 | Member | Hunts for |
 |---|---|
 | `principal-engineer` | Unjustified assumptions, premature abstraction, speculative scale, single points of failure, lock-in, YAGNI. The broadest; run it first. |
-| `simplifier` | Components with no job today, and the 80% design that replaces them. Most valuable before a schema freezes. |
+| `simplifier` | Components with no job today, and the 80% design that replaces them; audits each component's stated justification. Most valuable before a schema freezes. |
+| `completeness-auditor` | Requirements nothing delivers or tests: gaps, untested "done when" criteria, phase seams, unowned obligations. The simplifier's complement. |
 | `alternatives-architect` | The simplest, cheapest and lowest-risk alternatives, and which assumptions make your design win. |
 | `scaling-skeptic` | Scalability mechanisms with no measured bottleneck behind them. |
 | `failure-engineer` | Every failure walked through detection, recovery and time to recover. Aim it at a migration. |
@@ -58,7 +59,7 @@ prompt to a file for you to run in a new session.
 
 Start with `principal-engineer`. Then pick by what is about to become expensive to change:
 
-- **Before a schema or wire format freezes:** `simplifier`.
+- **Before a schema or wire format freezes:** `simplifier`, then `completeness-auditor` so the cuts did not remove anything a requirement needs.
 - **Before a migration or cutover:** `failure-engineer`, scoped to it.
 - **Before go-live:** `ops-reviewer`.
 - **Once open questions are settled:** `alternatives-architect`, so it compares against the real design.

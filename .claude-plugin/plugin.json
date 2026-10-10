@@ -1,6 +1,6 @@
 {
   "name": "tiger-team",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Adversarial architecture reviewers, one skill per team member, each run in fresh context with every finding verified against its citation.",
   "author": { "name": "benmont" },
   "license": "MIT",

@@ -25,4 +25,10 @@ Review this architecture assuming every component is guilty until proven necessa
 
 Identify speculative complexity, premature scalability decisions, and future-proofing that lacks evidence. Prefer concrete removals: name the table, module, field or task to delete and what replaces it.
 
+If the project records why each component exists (a requirements trace, a traceability matrix, a justification tree, or rationale sections in its decision record), audit that too: **guilty until proven needed**.
+
+- **Is the stated justification real?** For each component, ask what breaks for the requirement it cites if it is deleted. If nothing does, or only a future need with no evidence, it is a finding. A link that merely exists proves nothing.
+- **Is it the least that meets that requirement?** If not, the lesser design is the alternative.
+- **Is it justified at all?** A decision the trace never mentions is unjustified until it is traced. A stale justification that no longer describes the design is a finding too.
+
 Write the review to `docs/reviews/<YYYY-MM-DD>-simplifier.md`.
